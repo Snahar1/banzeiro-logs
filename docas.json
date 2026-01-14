@@ -1,0 +1,5 @@
+{
+    "name": "snahar/banzeiro-logs",
+    "version": "1.0.0",
+    "description": "Sistema de auditoria e logs de eventos em banco de dados."
+}
